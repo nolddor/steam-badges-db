@@ -59211,6 +59211,10 @@
         "name": "Sister Ray",
         "size": 10
     },
+    "3201730": {
+        "name": "Flamecraft",
+        "size": 10
+    },
     "3203440": {
         "name": "Tales of the Moon",
         "size": 5
@@ -59695,6 +59699,10 @@
         "name": "Beatdown City Survivors",
         "size": 10
     },
+    "3384600": {
+        "name": "Professor Layton and the New World of Steam",
+        "size": 13
+    },
     "3385370": {
         "name": "Maze Mice",
         "size": 15
@@ -60030,6 +60038,10 @@
     "3489700": {
         "name": "Stellar Blade™",
         "size": 8
+    },
+    "3492120": {
+        "name": "Legion Was Here",
+        "size": 15
     },
     "3492830": {
         "name": "Gunlocked 2",
@@ -61759,6 +61771,10 @@
         "name": "Market Manager Simulator",
         "size": 5
     },
+    "4697950": {
+        "name": "Fire and Water: Spirits of the Forest",
+        "size": 7
+    },
     "4699770": {
         "name": "Babel Legacy",
         "size": 7
@@ -61990,6 +62006,10 @@
     "5434890": {
         "name": "Zombies Idle Defense Tycoon",
         "size": 6
+    },
+    "5458210": {
+        "name": "How They Built the Pyramids",
+        "size": 9
     },
     "5495900": {
         "name": "Mossmingle",
