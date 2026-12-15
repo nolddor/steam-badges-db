@@ -140,7 +140,7 @@
         "size": 5
     },
     "8870": {
-        "name": "BioShock Infinite",
+        "name": "BioShock Infinite: Legacy Edition",
         "size": 7
     },
     "8930": {
@@ -16480,11 +16480,11 @@
         "size": 6
     },
     "409710": {
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "size": 6
     },
     "409720": {
-        "name": "BioShock 2 Remastered",
+        "name": "BioShock 2: Legacy Edition",
         "size": 6
     },
     "409730": {
@@ -48725,6 +48725,10 @@
     },
     "1484900": {
         "name": "Hoa",
+        "size": 6
+    },
+    "1485140": {
+        "name": "Ultrawings 2 Gold Edition",
         "size": 6
     },
     "1485590": {
