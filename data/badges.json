@@ -25079,6 +25079,10 @@
         "name": "BattleTime",
         "size": 8
     },
+    "509610": {
+        "name": "Beachhead 2000",
+        "size": 5
+    },
     "509620": {
         "name": "Last Stitch Goodnight",
         "size": 8
@@ -25285,6 +25289,10 @@
     },
     "511630": {
         "name": "Max, an Autistic Journey",
+        "size": 5
+    },
+    "511660": {
+        "name": "Beachhead 2002",
         "size": 5
     },
     "511670": {
@@ -34239,6 +34247,10 @@
         "name": "Magic Technology",
         "size": 13
     },
+    "614770": {
+        "name": "Beachhead: DESERT WAR",
+        "size": 5
+    },
     "614860": {
         "name": "XAOC",
         "size": 1
@@ -37050,6 +37062,10 @@
     "687920": {
         "name": "Tropical Liquor",
         "size": 8
+    },
+    "688020": {
+        "name": "Kitchen Simulator 2",
+        "size": 5
     },
     "688430": {
         "name": "Duel of Summoners : The Mabinogi Trading Card Game",
@@ -57083,6 +57099,10 @@
         "name": "FURRY BACKROOMS",
         "size": 5
     },
+    "2691470": {
+        "name": "Lisa Total investigation!",
+        "size": 10
+    },
     "2692280": {
         "name": "My Ex-Future Family Season 2",
         "size": 5
@@ -58667,6 +58687,10 @@
         "name": "Sex any cost but free",
         "size": 5
     },
+    "3056580": {
+        "name": "HEXAROMA: Village Builder",
+        "size": 5
+    },
     "3057290": {
         "name": "Furry Adventure Club and the Holy Grail",
         "size": 5
@@ -59803,6 +59827,10 @@
         "name": "Witchy Business",
         "size": 6
     },
+    "3415240": {
+        "name": "Cozy Organizer",
+        "size": 5
+    },
     "3416070": {
         "name": "Ropuka's Idle Island",
         "size": 5
@@ -60119,6 +60147,10 @@
         "name": "Tasty Bite",
         "size": 9
     },
+    "3521410": {
+        "name": "Cats & Cups",
+        "size": 15
+    },
     "3521660": {
         "name": "Blind Touch",
         "size": 6
@@ -60379,6 +60411,10 @@
         "name": "April Grove",
         "size": 5
     },
+    "3622640": {
+        "name": "Vending Machine Co.",
+        "size": 15
+    },
     "3623530": {
         "name": "Deified",
         "size": 7
@@ -60394,6 +60430,10 @@
     "3628950": {
         "name": "Succubus Successor: Delilah's Juicy Journey",
         "size": 5
+    },
+    "3633750": {
+        "name": "Love Confessions on the Adventure",
+        "size": 6
     },
     "3634520": {
         "name": "Samson",
@@ -60694,6 +60734,10 @@
     "3769130": {
         "name": "Keep on Mining!",
         "size": 7
+    },
+    "3771390": {
+        "name": "Carefully Stamped",
+        "size": 5
     },
     "3771660": {
         "name": "Pass Tiger Cage",
@@ -61230,6 +61274,10 @@
     "4084710": {
         "name": "Rayman Legends Retold",
         "size": 11
+    },
+    "4092940": {
+        "name": "Lucky Shot",
+        "size": 8
     },
     "4095490": {
         "name": "What's the Password?",
@@ -62050,5 +62098,9 @@
     "5497770": {
         "name": "Slimetopia",
         "size": 5
+    },
+    "5612210": {
+        "name": "Steam Winter Sale 2026",
+        "size": 10
     }
 }
