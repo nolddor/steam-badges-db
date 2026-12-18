@@ -38031,6 +38031,10 @@
         "name": "Monster Prom",
         "size": 8
     },
+    "743640": {
+        "name": "Achievement Clicker",
+        "size": 10
+    },
     "743890": {
         "name": "Mega Man X Legacy Collection",
         "size": 6
@@ -58688,7 +58692,7 @@
         "size": 5
     },
     "3056580": {
-        "name": "HEXAROMA: Village Builder",
+        "name": "HEXAROMA",
         "size": 5
     },
     "3057290": {
@@ -62100,7 +62104,7 @@
         "size": 5
     },
     "5612210": {
-        "name": "Steam Winter Sale 2026",
+        "name": "Winter Sale 2026",
         "size": 10
     }
 }
