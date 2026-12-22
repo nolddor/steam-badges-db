@@ -140,7 +140,7 @@
         "size": 5
     },
     "8870": {
-        "name": "BioShock Infinite: Legacy Edition",
+        "name": "BioShock Infinite",
         "size": 7
     },
     "8930": {
@@ -7701,6 +7701,10 @@
     },
     "317440": {
         "name": "Quantum Rush Champions",
+        "size": 10
+    },
+    "317470": {
+        "name": "Cubic Castles",
         "size": 10
     },
     "317510": {
