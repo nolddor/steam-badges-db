@@ -20,7 +20,7 @@
     "npm": ">=11.3.0"
   },
   "dependencies": {
-    "html-entities": "2.6.0",
+    "html-entities": "2.6.1",
     "winston": "3.19.0"
   },
   "devDependencies": {
