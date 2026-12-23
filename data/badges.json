@@ -43596,7 +43596,7 @@
         "size": 6
     },
     "1104660": {
-        "name": "MO:Astray",
+        "name": "MO: Astray",
         "size": 5
     },
     "1105500": {
@@ -61965,6 +61965,10 @@
     },
     "4805840": {
         "name": "Sheep Move Together",
+        "size": 5
+    },
+    "4813850": {
+        "name": "Stella Sora",
         "size": 5
     },
     "4818880": {
